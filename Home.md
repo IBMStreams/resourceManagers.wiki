@@ -4,3 +4,6 @@ The purpose of this project is to integrate IBM InfoSphere Streams with these cl
 
 Wiki contents:
 * [Brief Introduction to YARN](https://github.com/IBMStreams/resourceManagers/wiki/Introduction-to-Apache-YARN)
+* [Streams YARN Client](https://github.com/IBMStreams/resourceManagers/wiki/Streams-YARN-Client)
+* [Streams Application Master](https://github.com/IBMStreams/resourceManagers/wiki/Streams-Application-Master)
+* [Streams Instance Manager](https://github.com/IBMStreams/resourceManagers/wiki/Streams-Instance-Manager)
