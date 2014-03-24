@@ -7,3 +7,4 @@ Wiki contents:
 * [Streams YARN Client](https://github.com/IBMStreams/resourceManagers/wiki/Streams-YARN-Client)
 * [Streams Application Master](https://github.com/IBMStreams/resourceManagers/wiki/Streams-Application-Master)
 * [Streams Instance Manager](https://github.com/IBMStreams/resourceManagers/wiki/Streams-Instance-Manager)
+* [Streams YARN Configuration](https://github.com/IBMStreams/resourceManagers/wiki/Streams-YARN-Configuration)
