@@ -4,5 +4,4 @@ The Streams YARN Client is the user facing end of the system. In consists of two
 streams-on-yarn is a Python script that performs sanity checks on the commands, sets up environment variables and the Java classpath, and interfaces with the Streams Client.
 
 ### StreamsClient
-
-Under Construction.
+The StreamsClient serves two primary roles: 1) It interfaces with the Resource Manager and registers the Streams Application Manager by acquiring and Application ID and then submitting the StreamsAM Jar, and 2) Once the Streams Application Manager has been launched, it acts as a Thrift client to connect to the StreamsAM (which is a Thrift server) and enables the user to manipulate the Streams deployment, such as starting an instance.
