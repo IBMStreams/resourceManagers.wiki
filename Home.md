@@ -8,4 +8,4 @@ Wiki contents:
 * [Streams Application Master](https://github.com/IBMStreams/resourceManagers/wiki/Streams-Application-Master)
 * [Streams Instance Manager](https://github.com/IBMStreams/resourceManagers/wiki/Streams-Instance-Manager)
 * [Streams YARN Configuration](https://github.com/IBMStreams/resourceManagers/wiki/Streams-YARN-Configuration)
-* [Streams YARN JavaDocs](https://github.com/IBMStreams/resourceManagers/wiki/Streams-YARN-JavaDocs)
+* [Streams YARN JavaDocs](http://zubairnabi.github.io/streamsyarn/doc/)
