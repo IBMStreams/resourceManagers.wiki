@@ -32,17 +32,17 @@ Streams Service type: `NSR`, `SAM`, `SRM`, `SCH`, `AAS`, `SWS`, `HC`
 
 Encapsulates a container request.
 
-1. `long getId()`: Return the ID of the request
-2. `List<String> getHost()`: Return the list of hosts on which the container must reside
-3. `ServiceType getServiceType()`: Return the type of the associated Streams service
-4. `setAssignedContainer(IContainer container)`: Set the container for this request
-5. `String getInstanceId()`: Get the ID of the associated instance
+1. `long getId()`: Returns the ID of the request
+2. `List<String> getHost()`: Returns the list of hosts on which the container must reside
+3. `ServiceType getServiceType()`: Returns the type of the associated Streams service
+4. `setAssignedContainer(IContainer container)`: Sets the container for this request
+5. `String getInstanceId()`: Returns the ID of the associated instance
 
 ### `IContainerManager`
 
 Needs to be implemented by each cluster manager to enable container management:
 
-1. `requestContainer(IContainerRequest request)`: Request a container from the cluster manager
-2. `deployContainer(IContainer container)`: Deploy an assigned container
-3. `stopContainer(IContainer container)`: Stop a deployed container
-4. `releaseContainer(IContainer container)`: Release a container back to the cluster manager
+1. `requestContainer(IContainerRequest request)`: Requests a container from the cluster manager
+2. `deployContainer(IContainer container)`: Deploys an assigned container
+3. `stopContainer(IContainer container)`: Stops a deployed container
+4. `releaseContainer(IContainer container)`: Releases a container back to the cluster manager
