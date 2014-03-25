@@ -2,6 +2,7 @@ The Streams Application Master is a Thrift server that registers with the Resour
 
 ### Container Manager
 The Container Manager interfaces with the Resource Manager via `AMRMClientImpl` and with Node Managers via `NMClientImpl`. It internally maintains state in 4 data structures: 
+
 1. `allocatedContainerSet`: Set of the IDs of all allocated containers
 2. `containerMap`: Contains the state of each allocated container indexed by container ID
 3. `pendingRequests`: List of all pending container requests (sent to RM)
