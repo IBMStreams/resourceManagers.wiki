@@ -1,14 +1,36 @@
-Each Streams Instance is encapsulated within a Streams Instance Manager object. It is in charge of starting all Streams services for that instance. In addition, it exposes an interface `IContainerManager` which needs to be implemented by each cluster manager. Similarly, it also exposes a `Container` (internally implements `IContainer`) base class which needs to be extended by each cluster manager. Finally, the `IContainerRequest` needs to be implemented to enable a cluster manager specific representation. Collectively, these three artefacts allow the same Streams Instance Manager to work with other cluster managers, such as Apache Mesos, along with Apache YARN.
+Each Streams Instance is encapsulated within a Streams Instance Manager object. It is in charge of starting all Streams services for that instance. It exposes multiple interfaces that abstract away Streams instance management from cluster manager specific artefacts. In essence, this encapsulation allows the same Streams Instance Manager to work with other cluster managers, such as Apache Mesos, along with Apache YARN.
+
+
+### `ICommand`
+
+Represents the command that needs to be executed on a container along with its environment variables.
+
+1. `Map<String, String> getEnvironmentVariables()`: Returns the environment variables for the command
+2. `List<String> getCommand()`: Returns the command to execute
 
 ### `IContainer`
 
+Basic interface that represents a container type.
+
 Container `State`: `NEW`, `ASSIGNED`, `DEPLOYING`, `RUNNING`, `STOPPING`, `STOPPED`
+
+1. `ICommand getStartupCommand()`: Returns the command to execute in this container
+2. `long getId()`: Returns the container ID
+3. `String getHost()`: Returns the hostname for the machine on which this container resides
+4. `State getState()`: Returns the current state of the container
+5. `State getPreviousState()`: Returns the previous state of the container
+
+### `Container`
+
+Helper class that implements the `IContainer` interface. We expect that most cluster managers will directly use this class without the need to implement the `IContainer` interface.
 
 ### `ServiceType`
 
 Streams Service type: `NSR`, `SAM`, `SRM`, `SCH`, `AAS`, `SWS`, `HC`
 
 ### `IContainerRequest`
+
+Encapsulates a container request.
 
 1. `long getId()`: Return the ID of the request
 2. `List<String> getHost()`: Return the list of hosts on which the container must reside
@@ -17,15 +39,8 @@ Streams Service type: `NSR`, `SAM`, `SRM`, `SCH`, `AAS`, `SWS`, `HC`
 5. `String getInstanceId()`: Get the ID of the associated instance
 
 ### `IContainerManager`
-The cluster manager uses the following 4 methods to:
 
-1. `requestContainer(IContainerRequest request)`: Request a container from the cluster manager
-2. `deployContainer(IContainer container)`: Deploy an assigned container
-3. `stopContainer(IContainer container)`: Stop a deployed container
-4. `releaseContainer(IContainer container)`: Release a container back to the cluster manager
-
-### `IContainerManager`
-The cluster manager uses the following 4 methods to:
+Needs to be implemented by each cluster manager to enable container management:
 
 1. `requestContainer(IContainerRequest request)`: Request a container from the cluster manager
 2. `deployContainer(IContainer container)`: Deploy an assigned container
