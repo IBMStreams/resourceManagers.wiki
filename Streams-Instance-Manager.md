@@ -1,5 +1,7 @@
 Each Streams Instance is encapsulated within a Streams Instance Manager object. It is in charge of starting all Streams services for that instance. It exposes multiple interfaces that abstract away Streams instance management from cluster manager specific artefacts. In essence, this encapsulation allows the same Streams Instance Manager to work with other cluster managers, such as Apache Mesos, along with Apache YARN.
 
+### `Download Link`
+[Here](https://www.ibm.com/developerworks/community/files/app/file/40d4ce74-f0b6-4e41-81b1-81e1b3517c09)
 
 ### `ICommand`
 
