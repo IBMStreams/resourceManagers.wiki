@@ -4,5 +4,5 @@ The purpose of this project is to integrate IBM InfoSphere Streams with these cl
 
 Wiki contents:
 * [Brief Introduction to YARN](https://github.com/IBMStreams/resourceManagers/wiki/Introduction-to-Apache-YARN)
-* [Steams 3.2 support for Yarn](https://github.com/IBMStreams/resourceManagers/wiki/Yarn-Support-for-Streams-3.2)
-* [Current Streams support for Yarn](https://github.com/IBMStreams/resourceManagers/wiki/Yarn-Support-for-current-version-of-Streams)
+* [Yarn support for Steams 3.2](https://github.com/IBMStreams/resourceManagers/wiki/Yarn-Support-for-Streams-3.2)
+* [Yarn support for latest version of Streams](https://github.com/IBMStreams/resourceManagers/wiki/Yarn-Support-for-current-version-of-Streams)
