@@ -1,4 +1,4 @@
-The (configuration file)[https://github.com/IBMStreams/resourceManagers/blob/master/yarn/com.ibm.streams.yarn/etc/streams-am.properties] provides default values for various knobs in the Application Master. These values must be specified before the Application Master is deployed and cannot be changed/updated unless the application master is stopped and restarted.
+The [configuration file](https://github.com/IBMStreams/resourceManagers/blob/master/yarn/com.ibm.streams.yarn/etc/streams-am.properties) provides default values for various knobs in the Application Master. These values must be specified before the Application Master is deployed and cannot be changed/updated unless the application master is stopped and restarted.
 
 * `AM_QUEUE_NAME=default` Queue name for the application master.
 * `AM_CORES=2`            Cores that are allocated to the application master.
