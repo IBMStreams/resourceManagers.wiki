@@ -9,4 +9,6 @@ cores=2
 * The `memory` property is the maximum amount of memory in MB that will be requested for the container. 
 * The `cores` property is the maximum amount of cpu cores that will be requested for the container.
 
+Note that the tag properties should be applied before the resources are requested to be effective. 
+
 Refer to the Apache Yarn documentation on how the memory and cores are mapped to actual resources. The default memory/cpu values for various types of resources are specified [here](https://github.com/IBMStreams/resourceManagers/wiki/Streams-Yarn-Configuration-2.0)
